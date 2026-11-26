@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+httpx
+pydantic[email]
+pytest>=8.3,<9
+pytest-asyncio==0.26.*
